@@ -1,0 +1,85 @@
+/* =========================================================
+   TOKENS — troque a identidade visual do site por aqui
+   ========================================================= */
+
+/* Fontes hospedadas localmente (assets/fontes) */
+@font-face {
+  font-family: "Anton";
+  src: url("../assets/fontes/anton-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Kaushan Script";
+  src: url("../assets/fontes/kaushan-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fontes/inter-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../assets/fontes/jetbrains-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Paleta */
+  --c-bg: #050B18;        /* fundo principal */
+  --c-surface: #0B1F3A;   /* cartões, painéis */
+  --c-surface-2: #081428; /* entre o fundo e a superfície */
+  --c-blue: #1C8CFF;      /* destaque principal */
+  --c-cyan: #22C3E6;      /* destaque secundário */
+  --c-text: #F4F7FB;      /* texto principal */
+  --c-muted: #93A3BC;     /* texto secundário (contraste AA sobre fundo e superfície) */
+  --c-line: rgba(244, 247, 251, 0.1);
+  --c-line-strong: rgba(244, 247, 251, 0.22);
+  --c-pending: #FFC857;   /* marcador [PREENCHER] */
+
+  --grad-accent: linear-gradient(100deg, var(--c-blue), var(--c-cyan));
+
+  /* Tipografia */
+  --f-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --f-script: "Kaushan Script", "Brush Script MT", cursive;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --fs-h2: clamp(2.75rem, 1.6rem + 5vw, 6rem);
+
+  /* Espaços */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-section: clamp(5rem, 3rem + 8vw, 10rem);
+
+  --container: 1320px;
+  --gutter: clamp(1.25rem, 0.5rem + 3vw, 3rem);
+  --nav-h: 72px;
+
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 20px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.7s;
+}
