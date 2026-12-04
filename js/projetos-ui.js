@@ -231,7 +231,7 @@
       var cat = CATEGORIAS[p.categoria] || { nome: p.categoria };
       return h('li', null, h('a', { href: '#projeto/' + p.slug, 'aria-haspopup': 'dialog' },
         h('img', { src: p.capa, alt: '', loading: 'lazy', width: 52, height: 40 }),
-        h('span', null, txt(p.titulo, 'strong'), h('small', null, cat.nome, ' · ', txt(p.ano))),
+        h('span', null, txt(p.titulo, 'strong'), h('small', null, cat.nome, ' · ', h('span', { class: 'destaques__live' }, 'No ar'))),
         icon('i-arrow-ur')
       ));
     }));

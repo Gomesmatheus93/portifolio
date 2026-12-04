@@ -53,7 +53,8 @@
 
   function pad(n) { return n < 10 ? '0' + n : String(n); }
 
-  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  // Animações sempre ativas, mesmo com "menos movimento" ligado no sistema
+  var reducedMotion = { matches: false };
 
   window.U = { h: h, txt: txt, icon: icon, isPending: isPending, normalize: normalize, pad: pad, reducedMotion: reducedMotion, PENDENTE: PENDENTE };
 })();

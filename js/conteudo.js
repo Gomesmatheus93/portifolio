@@ -13,8 +13,7 @@ window.CONTEUDO = {
     whatsappTexto: 'Olá, Matheus! Vi seu portfólio e quero conversar sobre um projeto.',
     github: '',             // ex.: 'https://github.com/seu-usuario'
     linkedin: '',           // ex.: 'https://www.linkedin.com/in/seu-usuario'
-    instagram: '',          // ex.: 'https://www.instagram.com/seu-usuario'
-    local: 'Mossoró, RN · atendimento remoto'
+    instagram: ''           // ex.: 'https://www.instagram.com/seu-usuario'
   },
 
   /* ---------- Frase do cartão em "Sobre" ---------- */
@@ -30,8 +29,7 @@ window.CONTEUDO = {
     'Desenvolvimento web',
     'Design gráfico',
     'Identidade visual',
-    'Edição de vídeo',
-    '[PREENCHER]'
+    'Edição de vídeo'
   ],
 
   /* ---------- Processo em 5 etapas ----------
@@ -48,16 +46,14 @@ window.CONTEUDO = {
      nome: texto exibido · icone (opcional): caminho de um SVG em assets/icones/ */
   ferramentas: {
     codigo: [
-      { nome: '[PREENCHER]' },
-      { nome: '[PREENCHER]' },
-      { nome: '[PREENCHER]' }
-      // ex.: { nome: 'HTML' }, { nome: 'JavaScript' }, { nome: 'React' }...
+      { nome: 'JavaScript', icone: 'assets/icones/javascript.svg' },
+      { nome: 'TypeScript', icone: 'assets/icones/typescript.svg' },
+      { nome: 'React',      icone: 'assets/icones/react.svg' }
     ],
     design: [
-      { nome: '[PREENCHER]' },
-      { nome: '[PREENCHER]' },
-      { nome: '[PREENCHER]' }
-      // ex.: { nome: 'Photoshop' }, { nome: 'Illustrator' }, { nome: 'Figma' }, { nome: 'Premiere' }...
+      { nome: 'Photoshop',      icone: 'assets/icones/photoshop.svg' },
+      { nome: 'After Effects',  icone: 'assets/icones/after-effects.svg' },
+      { nome: 'Premiere',       icone: 'assets/icones/premiere.svg' }
     ]
   },
 

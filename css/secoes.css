@@ -251,7 +251,7 @@
 .hero__tag--code { left: calc(50% - min(19vw, 330px)); top: 42%; }
 .hero__tag--design { left: calc(50% + min(13vw, 230px)); top: 58%; color: var(--c-text); border-color: rgba(28, 140, 255, 0.6); }
 
-@media (prefers-reduced-motion: no-preference) {
+@media all { /* animações sempre ativas */
   .hero__tag--code { animation: float 6s ease-in-out infinite; }
   .hero__tag--design { animation: float 7s ease-in-out -2s infinite; }
   .js .hero__word,
@@ -294,7 +294,7 @@
   border-radius: 50%;
   background: var(--c-cyan);
 }
-@media (prefers-reduced-motion: no-preference) {
+@media all { /* animações sempre ativas */
   .pulse::after {
     content: "";
     position: absolute;
@@ -666,7 +666,7 @@
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
 }
-@media (prefers-reduced-motion: no-preference) {
+@media all { /* animações sempre ativas */
   .modal[open] { animation: modal-in 0.45s var(--ease-out); }
   .modal[open]::backdrop { animation: fade 0.3s ease; }
 }
@@ -1049,7 +1049,7 @@
 
 .sobre__grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
   gap: var(--space-6);
   align-items: start;
 }
@@ -1176,7 +1176,7 @@
 }
 
 @media (max-width: 1199px) {
-  .sobre__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sobre__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
 }
 @media (max-width: 799px) {
   .sobre__top { grid-template-columns: 1fr; }
@@ -1189,7 +1189,7 @@
 /* =================== TRAJETÓRIA =================== */
 .trajetoria__grid {
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-8);
   align-items: start;
 }
@@ -1243,7 +1243,7 @@
   color: var(--c-muted);
   max-width: 80ch;
 }
-@media (prefers-reduced-motion: no-preference) {
+@media all { /* animações sempre ativas */
   .acc[open] .acc__body { animation: fade-up 0.45s var(--ease-out); }
 }
 @media (max-width: 599px) {
@@ -1255,9 +1255,10 @@
 }
 
 .destaques {
-  position: sticky;
-  top: calc(var(--nav-h) + var(--space-5));
+  position: relative;
+  width: min(400px, 100%);
   padding: var(--space-6);
+  overflow: hidden;
   border-radius: var(--radius-lg);
   border: 1px solid var(--c-line);
   background: linear-gradient(180deg, var(--c-surface) 0%, var(--c-surface-2) 100%);

@@ -200,7 +200,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 /* ---------- Animações ao rolar ----------
    Só escondemos os elementos se o JS estiver ativo (classe .js no <html>)
    e se a pessoa não pediu menos movimento. */
-@media (prefers-reduced-motion: no-preference) {
+@media all { /* animações sempre ativas */
   .js [data-reveal] {
     opacity: 0;
     transform: translateY(28px);
@@ -213,11 +213,3 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}

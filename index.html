@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Matheus Gomes · Desenvolvedor e Designer Gráfico</title>
-  <meta name="description" content="Portfólio de Matheus Gomes, desenvolvedor e designer gráfico em Mossoró, RN. Sites, sistemas, identidade visual e vídeo, com atendimento remoto.">
+  <meta name="description" content="Portfólio de Matheus Gomes, desenvolvedor e designer gráfico. Sites, sistemas, identidade visual e vídeo.">
   <meta name="theme-color" content="#050B18">
   <meta name="author" content="Matheus Gomes">
 
@@ -25,6 +25,7 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/secoes.css">
+  <link rel="stylesheet" href="css/animacoes.css">
 
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -70,7 +71,7 @@
       <nav class="nav__menu" id="menu-principal" aria-label="Principal">
         <ul role="list" class="nav__links">
           <li><a href="#projetos" data-nav-link="projetos">Projetos</a></li>
-          <li><a href="#sobre" data-nav-link="sobre">Sobre</a></li>
+          <li><a href="#ferramentas" data-nav-link="ferramentas">Ferramentas</a></li>
           <li><a href="#trajetoria" data-nav-link="trajetoria">Trajetória</a></li>
           <li><a href="#contato" data-nav-link="contato">Contato</a></li>
         </ul>
@@ -102,19 +103,12 @@
                width="1100" height="1703"
                alt="" fetchpriority="high" decoding="async">
         </div>
-        <span class="hero__tag hero__tag--code">&lt;dev /&gt;</span>
-        <span class="hero__tag hero__tag--design">design ✦</span>
       </div>
 
       <div class="hero__inner container">
         <p class="hero__kicker eyebrow">
           <span class="eyebrow__num">Firmus Tech</span>
           <span aria-hidden="true">·</span> Código + Design
-        </p>
-
-        <p class="hero__status">
-          <span class="pulse" aria-hidden="true"></span>
-          Disponível para novos projetos
         </p>
 
         <div class="hero__intro">
@@ -136,10 +130,6 @@
               Ver projetos
               <svg aria-hidden="true"><use href="#i-arrow-down"/></svg>
             </a>
-            <p class="hero__loc">
-              <svg aria-hidden="true" width="16" height="16"><use href="#i-pin"/></svg>
-              Mossoró, RN · atendo remotamente
-            </p>
           </div>
         </div>
 
@@ -165,7 +155,6 @@
             <p class="eyebrow"><span class="eyebrow__num">01</span> / Projetos selecionados</p>
             <h2 class="title" id="projetos-titulo">Código que funciona.<br><em>Design que comunica</em><span class="dot">.</span></h2>
           </div>
-          <p class="lead" data-reveal>Desenvolvimento, design e vídeo no mesmo lugar. Abra um projeto para ver o processo, a minha função e as ferramentas.</p>
         </div>
 
         <div class="toolbar" data-reveal>
@@ -195,7 +184,7 @@
     <!-- ============ 02 DO RASCUNHO AO FINAL ============ -->
     <section class="section rascunho" id="processo" aria-labelledby="rascunho-titulo" data-section="projetos">
       <div class="container rascunho__grid">
-        <div class="rascunho__text" data-reveal>
+        <div class="rascunho__text" data-reveal="left">
           <p class="eyebrow"><span class="eyebrow__num">02</span> / Por trás da entrega</p>
           <h2 class="title" id="rascunho-titulo">Do rascunho<br><em>ao final</em><span class="dot">.</span></h2>
           <p class="lead">Arraste a linha para comparar a primeira ideia com a versão entregue. Uma tela de sistema e uma peça gráfica, com o mesmo cuidado nas duas.</p>
@@ -211,7 +200,7 @@
           <p class="rascunho__meta" data-compare-meta></p>
         </div>
 
-        <div class="compare" id="painel-compare" role="tabpanel" aria-labelledby="tab-tela" data-compare-root data-reveal>
+        <div class="compare" id="painel-compare" role="tabpanel" aria-labelledby="tab-tela" data-compare-root data-reveal="right">
           <div class="compare__frame" style="--pos: 50%">
             <img class="compare__img compare__img--after" data-after src="" alt="" width="1600" height="1000" loading="lazy" decoding="async">
             <div class="compare__before">
@@ -229,7 +218,7 @@
     </section>
 
     <!-- ============ 03 FERRAMENTAS ============ -->
-    <section class="section ferramentas" id="ferramentas" aria-labelledby="ferramentas-titulo" data-section="sobre">
+    <section class="section ferramentas" id="ferramentas" aria-labelledby="ferramentas-titulo" data-section="ferramentas">
       <div class="container">
         <div class="section__head">
           <div data-reveal>
@@ -238,12 +227,12 @@
           </div>
         </div>
         <div class="tools">
-          <div class="tools__col" data-reveal>
+          <div class="tools__col" data-reveal="left">
             <h3 class="tools__title"><svg aria-hidden="true"><use href="#i-code"/></svg> Código</h3>
             <ul class="tools__list" role="list" data-tools="codigo"></ul>
           </div>
           <div class="tools__divider" aria-hidden="true"><span>+</span></div>
-          <div class="tools__col" data-reveal style="--reveal-delay: .1s">
+          <div class="tools__col" data-reveal="right" style="--reveal-delay: .1s">
             <h3 class="tools__title"><svg aria-hidden="true"><use href="#i-pen"/></svg> Design &amp; Vídeo</h3>
             <ul class="tools__list" role="list" data-tools="design"></ul>
           </div>
@@ -251,77 +240,24 @@
       </div>
     </section>
 
-    <!-- ============ 04 SOBRE ============ -->
-    <section class="section sobre" id="sobre" aria-labelledby="sobre-titulo" data-section="sobre">
-      <div class="container">
-        <div class="sobre__top">
-          <div data-reveal>
-            <p class="eyebrow"><span class="eyebrow__num">04</span> / Por trás do trabalho</p>
-            <h2 class="title" id="sobre-titulo">Lógica de quem programa.<br><em>Olhar de quem desenha</em><span class="dot">.</span></h2>
-          </div>
-          <div class="sobre__bio" data-reveal>
-            <p>Sou Matheus Gomes, desenvolvedor e designer gráfico em Mossoró, RN, à frente da <strong>Firmus Tech</strong>. Atendo clientes de qualquer lugar, de forma remota.</p>
-            <p class="preencher">[PREENCHER] Conte em 2 ou 3 frases como você começou, o que gosta de resolver e para quem trabalha.</p>
-          </div>
-        </div>
-
-        <div class="sobre__grid">
-          <figure class="sobre__photo" data-reveal>
-            <img src="assets/img/sobre-900.webp"
-                 srcset="assets/img/sobre-560.webp 560w, assets/img/sobre-900.webp 900w"
-                 sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 30vw"
-                 width="900" height="1125" loading="lazy" decoding="async"
-                 alt="Matheus Gomes de camisa polo preta, com as mãos para trás, em frente a uma parede clara iluminada por uma luz quente.">
-            <figcaption>Matheus Gomes · Firmus Tech</figcaption>
-          </figure>
-
-          <div class="sobre__col" data-reveal style="--reveal-delay: .05s">
-            <h3 class="sobre__h">Formação</h3>
-            <ul class="formacao" role="list" data-formacao></ul>
-
-            <h3 class="sobre__h">Especialidades</h3>
-            <ul class="chips" role="list" data-especialidades></ul>
-          </div>
-
-          <div class="sobre__col" data-reveal style="--reveal-delay: .1s">
-            <h3 class="sobre__h">Meu processo</h3>
-            <ol class="processo" role="list" data-processo></ol>
-          </div>
-
-          <blockquote class="quote" data-reveal style="--reveal-delay: .15s">
-            <svg class="quote__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22C0 9 7 1 20 0v7c-6 1-10 5-10 12h10v17H0Zm28 0V22C28 9 35 1 48 0v7c-6 1-10 5-10 12h10v17H28Z" fill="currentColor"/></svg>
-            <p class="quote__text" data-frase></p>
-            <footer class="quote__sign">Matheus</footer>
-            <p class="quote__brand">Firmus Tech · Código + Design</p>
-          </blockquote>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 05 TRAJETÓRIA ============ -->
+    <!-- ============ 04 TRAJETÓRIA ============ -->
     <section class="section trajetoria" id="trajetoria" aria-labelledby="trajetoria-titulo" data-section="trajetoria">
       <div class="container trajetoria__grid">
         <div>
           <div data-reveal>
-            <p class="eyebrow"><span class="eyebrow__num">05</span> / Trajetória</p>
+            <p class="eyebrow"><span class="eyebrow__num">04</span> / Trajetória</p>
             <h2 class="title" id="trajetoria-titulo">Cada etapa<br><em>somou uma camada</em><span class="dot">.</span></h2>
           </div>
-          <div class="accordion" data-trajetoria data-reveal></div>
+          <div class="accordion" data-trajetoria data-stagger></div>
         </div>
-
-        <aside class="destaques" aria-labelledby="destaques-titulo" data-reveal>
-          <p class="eyebrow">Projetos em destaque</p>
-          <p class="destaques__title" id="destaques-titulo">No ar<br><em>e em uso</em><span class="dot">.</span></p>
-          <ul class="destaques__list" role="list" data-destaques></ul>
-        </aside>
       </div>
     </section>
 
-    <!-- ============ 06 CONTATO ============ -->
+    <!-- ============ 05 CONTATO ============ -->
     <section class="section contato" id="contato" aria-labelledby="contato-titulo" data-section="contato">
       <div class="container contato__grid">
         <div data-reveal>
-          <p class="eyebrow"><span class="eyebrow__num">06</span> / Seu próximo projeto</p>
+          <p class="eyebrow"><span class="eyebrow__num">05</span> / Seu próximo projeto</p>
           <h2 class="title" id="contato-titulo">Vamos tirar<br>sua ideia<br><em>do papel</em><span class="dot">.</span></h2>
           <p class="lead">Me conte o que você precisa: um site, um sistema, uma identidade visual ou tudo junto. Eu respondo com os próximos passos.</p>
           <a class="btn btn--primary contato__cta" href="#" data-cta-conversa>
@@ -330,7 +266,7 @@
           </a>
         </div>
 
-        <ul class="contatos" role="list" data-contatos data-reveal style="--reveal-delay: .1s"></ul>
+        <ul class="contatos" role="list" data-contatos data-stagger></ul>
       </div>
     </section>
   </main>
@@ -338,8 +274,8 @@
   <!-- ============ RODAPÉ ============ -->
   <footer class="footer">
     <div class="container">
-      <p class="footer__big" aria-hidden="true">Matheus Gomes<span class="dot">.</span></p>
-      <div class="footer__row">
+      <p class="footer__big" aria-hidden="true" data-reveal="zoom">Matheus Gomes<span class="dot">.</span></p>
+      <div class="footer__row" data-reveal>
         <p>© <span data-ano></span> Matheus Gomes · Firmus Tech. Código e design no mesmo projeto.</p>
         <ul class="footer__social" role="list" data-social></ul>
         <a class="icon-btn" href="#topo" aria-label="Voltar ao topo"><svg aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
@@ -366,5 +302,6 @@
   <script src="js/projetos-ui.js"></script>
   <script src="js/comparador.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/animacoes.js"></script>
 </body>
 </html>

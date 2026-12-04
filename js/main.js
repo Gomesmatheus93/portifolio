@@ -93,8 +93,7 @@
     { rotulo: 'WhatsApp', icone: 'i-whatsapp', href: wa, valor: ct.whatsapp ? formatarFone(ct.whatsapp) : '' },
     { rotulo: 'GitHub', icone: 'i-github', href: ct.github, valor: ct.github ? semProtocolo(ct.github) : '' },
     { rotulo: 'LinkedIn', icone: 'i-linkedin', href: ct.linkedin, valor: ct.linkedin ? semProtocolo(ct.linkedin) : '' },
-    { rotulo: 'Instagram', icone: 'i-instagram', href: ct.instagram, valor: ct.instagram ? semProtocolo(ct.instagram) : '' },
-    { rotulo: 'Base', icone: 'i-pin', href: '', valor: ct.local, fixo: true }
+    { rotulo: 'Instagram', icone: 'i-instagram', href: ct.instagram, valor: ct.instagram ? semProtocolo(ct.instagram) : '' }
   ];
 
   var ctUl = document.querySelector('[data-contatos]');
