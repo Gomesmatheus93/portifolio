@@ -70,6 +70,16 @@ Depois, no GitHub: *Settings → Pages → Branch: main / root*.
 
 Domínio próprio (ex.: `firmustech.com.br`): configure no painel da hospedagem escolhida.
 
+**Docker (VPS, Coolify, Easypanel, Railway, Render…):**
+```bash
+docker build -t portfolio .
+docker run -d --name portfolio --restart unless-stopped -p 8080:8080 portfolio
+# → http://localhost:8080
+```
+A imagem usa o nginx sem root (porta 8080), com gzip e cache configurados em `nginx.conf`. Ela recebe só os arquivos que o site usa; os originais de `assets/fotos` e as capturas em alta ficam de fora. Depois de editar o site, rode o `build` de novo e recrie o container.
+
+Com Podman, use `podman build --format docker -t portfolio .` para manter o healthcheck.
+
 ## Acessibilidade e desempenho
 - HTML semântico, link "Pular para o conteúdo", foco visível, menu e modal utilizáveis pelo teclado (Esc fecha os dois), comparador controlável pelas setas.
 - Todas as animações respeitam `prefers-reduced-motion`.

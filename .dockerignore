@@ -1,0 +1,9 @@
+# Evita enviar ao Docker arquivos que a imagem não usa (deixa o build mais rápido)
+.git
+.vscode
+README.md
+Dockerfile
+.dockerignore
+assets/fotos
+assets/*.png
+assets/Sem título
